@@ -1,0 +1,404 @@
+[
+  {
+    "nome": "Velozes e furiosos",
+    "descricao": "Brian O'Conner é um policial que se infiltra no submundo dos rachas de rua para investigar uma série de furtos. Enquanto tenta ganhar o respeito e a confiança do líder Dom Toretto, ele corre o risco de ser desmascarado.",
+    "ano": 2001,
+    "link": "https://www.adorocinema.com/filmes/filme-29173/",
+    "tags": [
+      "Brian",
+      "O'Conner",
+      "Dom",
+      "Toretto"
+    ]
+  },
+  {
+    "nome": "Homem de Ferro",
+    "descricao": "Tony Stark é um industrial bilionário e inventor brilhante que realiza testes bélicos no exterior, mas é sequestrado por terroristas que o forçam a construir uma arma devastadora. Em vez disso, ele constrói uma armadura blindada e enfrenta seus sequestradores. Quando volta aos Estados Unidos, Stark aprimora a armadura e a utiliza para combater o crime.",
+    "ano": 2008,
+    "link": "https://www.adorocinema.com/filmes/filme-53751/",
+    "tags": [
+      "Tony",
+      "Stark",
+      "Homem de Ferro"
+    ]
+  },
+  {
+    "nome": "O Poderoso Chefão",
+    "descricao": "Don Vito Corleone (Marlon Brando) é o chefe de uma família mafiosa em Nova York. Quando um atentado o deixa incapacitado, seu filho mais novo, Michael (Al Pacino), que sempre se manteve afastado dos negócios, é forçado a assumir o comando e se vingar.",
+    "ano": 1972,
+    "link": "https://www.adorocinema.com/filmes/filme-1953/",
+    "tags": [
+      "Don Corleone",
+      "Michael Corleone"
+    ]
+  },
+  {
+    "nome": "Matrix",
+    "descricao": "Um jovem programador, Thomas Anderson (Keanu Reeves), descobre que o mundo em que vive é uma simulação criada por máquinas. Convidado a se juntar a um grupo de rebeldes, ele se torna Neo, a esperança da humanidade para se libertar da Matrix.",
+    "ano": 1999,
+    "link": "https://www.adorocinema.com/filmes/filme-20161/",
+    "tags": [
+      "Thomas Anderson",
+      "Neo",
+      "Matrix"
+    ]
+  },
+  {
+    "nome": "Forrest Gump - O Contador de Histórias",
+    "descricao": "Quarenta anos da história dos Estados Unidos são vistos pelos olhos de Forrest Gump (Tom Hanks), um homem com um QI abaixo da média, mas com boas intenções. Ele participa de eventos históricos cruciais, sempre pensando em seu amor de infância.",
+    "ano": 1994,
+    "link": "https://www.adorocinema.com/filmes/filme-11623/",
+    "tags": [
+      "Forrest Gump",
+      "Tom Hanks",
+      "Contador de Histórias"
+    ]
+  },
+  {
+    "nome": "Stranger things",
+    "descricao": "Na década de 1980, um grupo de amigos se envolve em uma série de eventos sobrenaturais na pacata cidade de Hawkins. Eles enfrentam criaturas monstruosas, agências secretas do governo e se aventuram em dimensões paralelas.",
+    "ano": 2016,
+    "link": "https://www.netflix.com/br/title/80057281",
+    "tags": [
+      "Will",
+      "Max",
+      "onze"
+    ]
+  },
+  {
+    "nome": "La Casa de Papel",
+    "descricao": "Oito ladrões se trancam com reféns na Casa da Moeda da Espanha. Seu líder, o Professor, manipula a polícia para realizar um plano ambicioso. O objetivo é imprimir bilhões de euros e realizar o maior roubo da história.",
+    "ano": 2017,
+    "link": "https://www.adorocinema.com/series/serie-21494/",
+    "tags": [
+      "Professor",
+      "Tóquio",
+      "Berlim"
+    ]
+  },
+  {
+    "nome": "Breaking Bad",
+    "descricao": "Ao descobrir que tem um câncer terminal, o professor de química Walter White (Bryan Cranston) decide usar seus conhecimentos para fabricar metanfetamina e garantir o futuro financeiro de sua família. Ele se junta ao ex-aluno Jesse Pinkman (Aaron Paul) e mergulha no perigoso mundo do crime.",
+    "ano": 2008,
+    "link": "https://www.adorocinema.com/series/serie-3517/",
+    "tags": [
+      "Walter White",
+      "Heisenberg",
+      "Jesse Pinkman"
+    ]
+  },
+  {
+    "nome": "The Witcher",
+    "descricao": "Geralt de Rívia (Henry Cavill), um caçador de monstros solitário, luta para encontrar seu lugar em um mundo onde as pessoas frequentemente se mostram mais perversas do que as bestas. Seu destino está entrelaçado com o de uma poderosa feiticeira e uma jovem princesa com um segredo perigoso.",
+    "ano": 2019,
+    "link": "https://www.adorocinema.com/series/serie-22892/",
+    "tags": [
+      "Geralt de Rívia",
+      "Yennefer",
+      "Ciri"
+    ]
+  },
+  {
+    "nome": "O Cavaleiro das Trevas",
+    "descricao": "Batman enfrenta o Coringa, um mestre do caos que busca destruir a ordem em Gotham, forçando o herói a questionar tudo o que ele representa.",
+    "ano": "2008",
+    "link": "https://www.warnerbros.com/movies/dark-knight",
+    "tags": [
+      "DC Comics",
+      "Super-herói",
+      "Crime",
+      "Christopher Nolan"
+    ]
+  },
+  {
+    "nome": "Pulp Fiction",
+    "descricao": "As vidas de dois assassinos de aluguel, um pugilista, a esposa de um gângster e dois ladrões de lanchonete se entrelaçam em quatro histórias de violência e redenção em Los Angeles.",
+    "ano": "1994",
+    "link": "https://www.miramax.com/movie/pulp-fiction/",
+    "tags": [
+      "Quentin Tarantino",
+      "Neo-noir",
+      "Cult",
+      "Crime"
+    ]
+  },
+  {
+    "nome": "A Origem",
+    "descricao": "Um ladrão que rouba segredos corporativos usando tecnologia de compartilhamento de sonhos é contratado para uma tarefa reversa: implantar uma ideia na mente de um CEO.",
+    "ano": "2010",
+    "link": "https://www.warnerbros.com/movies/inception",
+    "tags": [
+      "Ficção Científica",
+      "Sonhos",
+      "Christopher Nolan",
+      "Psicológico"
+    ]
+  },
+  {
+    "nome": "A Lista de Schindler",
+    "descricao": "Durante a Segunda Guerra Mundial, o empresário alemão Oskar Schindler salva mais de mil judeus poloneses do Holocausto, transformando sua fábrica em um refúgio seguro.",
+    "ano": "1993",
+    "link": "https://www.schindlerslist.com/",
+    "tags": [
+      "Drama Histórico",
+      "Guerra",
+      "Holocausto",
+      "Steven Spielberg"
+    ]
+  },
+  {
+    "nome": "O Senhor dos Anéis: A Sociedade do Anel",
+    "descricao": "Um hobbit, Frodo Bolseiro, herda um anel mágico e parte em uma épica jornada para destruí-lo nas profundezas de Mordor antes que o Lorde das Trevas Sauron o recupere.",
+    "ano": "2001",
+    "link": "https://www.lordoftherings.net/film/fellowship-of-the-ring",
+    "tags": [
+      "Fantasia Épica",
+      "Aventura",
+      "J.R.R. Tolkien",
+      "Terra Média"
+    ]
+  },
+  {
+    "nome": "Clube da Luta",
+    "descricao": "Um insone trabalhador de escritório e um fabricante de sabonetes formam um clube da luta subterrâneo que evolui para algo muito maior, desafiando a sociedade de consumo.",
+    "ano": "1999",
+    "link": "https://www.searchlightpictures.com/fight-club/",
+    "tags": [
+      "Thriller",
+      "Psicológico",
+      "Cult",
+      "Identidade"
+    ]
+  },
+  {
+    "nome": "Parasita",
+    "descricao": "Uma família pobre planeja se infiltrar na vida de uma família rica, resultando em uma série de eventos inesperados e violentos que expõem as disparidades sociais.",
+    "ano": "2019",
+    "link": "https://www.cjenm.com/en/business/film/parasite/",
+    "tags": [
+      "Comédia Sombria",
+      "Suspense",
+      "Coreano",
+      "Bong Joon-ho"
+    ]
+  },
+  {
+    "nome": "O Resgate do Soldado Ryan",
+    "descricao": "Durante a invasão da Normandia na Segunda Guerra Mundial, um grupo de soldados é enviado em uma missão perigosa para resgatar o paraquedista James Ryan, o único sobrevivente de quatro irmãos.",
+    "ano": "1998",
+    "link": "https://www.dreamworks.com/saving-private-ryan",
+    "tags": [
+      "Guerra",
+      "Drama",
+      "Steven Spielberg",
+      "Dia D"
+    ]
+  },
+  {
+    "nome": "Interestelar",
+    "descricao": "Uma equipe de exploradores viaja através de um buraco de minhoca para garantir a sobrevivência da humanidade, enquanto a Terra se torna inabitável devido a mudanças climáticas.",
+    "ano": "2014",
+    "link": "https://www.warnerbros.com/movies/interstellar",
+    "tags": [
+      "Espaço",
+      "Ficção Científica",
+      "Christopher Nolan",
+      "Viagem no Tempo"
+    ]
+  },
+  {
+    "nome": "Se7en: Os Sete Crimes Capitais",
+    "descricao": "Dois detetives, um jovem e um veterano, caçam um serial killer que baseia seus crimes macabros nos sete pecados capitais.",
+    "ano": "1995",
+    "link": "https://www.warnerbros.com/movies/se7en",
+    "tags": [
+      "Suspense",
+      "Crime",
+      "Thriller Psicológico",
+      "Serial Killer"
+    ]
+  },
+  {
+    "nome": "A Viagem de Chihiro",
+    "descricao": "Uma jovem de 10 anos se perde em um mundo espiritual governado por deuses, bruxas e monstros, onde precisa trabalhar para libertar seus pais, transformados em porcos.",
+    "ano": "2001",
+    "link": "https://www.ghibli.jp/works/senntochihiro/",
+    "tags": [
+      "Animação",
+      "Fantasia",
+      "Studio Ghibli",
+      "Hayao Miyazaki"
+    ]
+  },
+  {
+    "nome": "Cidade de Deus",
+    "descricao": "Acompanha a vida de dois garotos, Buscapé e Zé Pequeno, que crescem em uma favela violenta do Rio de Janeiro, tomando caminhos drasticamente diferentes.",
+    "ano": "2002",
+    "link": "https://www.gloverart.com/city-of-god",
+    "tags": [
+      "Drama",
+      "Crime",
+      "Brasileiro",
+      "Favela"
+    ]
+  },
+  {
+    "nome": "Os Intocáveis",
+    "descricao": "Um aristocrata tetraplégico contrata um jovem das periferias, recém-saído da prisão, para ser seu auxiliar de enfermagem, desenvolvendo uma amizade improvável.",
+    "ano": "2011",
+    "link": "https://www.gaumont.fr/en/intouchables",
+    "tags": [
+      "Comédia Dramática",
+      "Francês",
+      "Amizade",
+      "Inspirador"
+    ]
+  },
+  {
+    "nome": "A Rede Social",
+    "descricao": "A história da criação do Facebook, focando nas disputas legais e nos conflitos de amizade de seu fundador, Mark Zuckerberg, durante a ascensão meteórica da plataforma.",
+    "ano": "2010",
+    "link": "https://www.sonypictures.com/movies/thesocialnetwork",
+    "tags": [
+      "Biografia",
+      "Drama",
+      "Tecnologia",
+      "David Fincher"
+    ]
+  },
+  {
+    "nome": "Game of Thrones",
+    "descricao": "Nove famílias nobres lutam pelo controle das terras míticas de Westeros, enquanto uma antiga ameaça no norte desperta e o inverno se aproxima.",
+    "ano": "2011",
+    "link": "https://www.hbo.com/game-of-thrones",
+    "tags": [
+      "Fantasia",
+      "Política",
+      "Guerra",
+      "Dragões",
+      "Séries de TV"
+    ]
+  },
+  {
+    "nome": "Succession",
+    "descricao": "Acompanha a família Roy, dona de um império midiático global, enquanto lutam pelo poder e controle da empresa Waystar RoyCo em meio à saúde frágil do patriarca Logan Roy.",
+    "ano": "2018",
+    "link": "https://www.hbo.com/succession",
+    "tags": [
+      "Sátira",
+      "Drama",
+      "Família Rica",
+      "Negócios",
+      "Séries de TV"
+    ]
+  },
+  {
+    "nome": "O Gambito da Rainha",
+    "descricao": "Beth Harmon, uma órfã prodígio, luta contra o vício e os preconceitos de gênero para se tornar a maior jogadora de xadrez do mundo durante a Guerra Fria.",
+    "ano": "2020",
+    "link": "https://www.netflix.com/title/80234304",
+    "tags": [
+      "Minissérie",
+      "Xadrez",
+      "Drama",
+      "Vício"
+    ]
+  },
+  {
+    "nome": "Chernobyl",
+    "descricao": "Uma minissérie que dramatiza os eventos de 1986, quando ocorreu o pior desastre nuclear da história, e os esforços heroicos para mitigar a catástrofe na Ucrânia Soviética.",
+    "ano": "2019",
+    "link": "https://www.hbo.com/chernobyl",
+    "tags": [
+      "Drama Histórico",
+      "Minissérie",
+      "Desastre Nuclear",
+      "União Soviética"
+    ]
+  },
+  {
+    "nome": "Friends",
+    "descricao": "Seis amigos de vinte e poucos anos lidam com os altos e baixos da vida, trabalho e relacionamentos enquanto vivem em Manhattan, Nova York.",
+    "ano": "1994",
+    "link": "https://www.warnerbros.com/tv/friends",
+    "tags": [
+      "Comédia",
+      "Sitcom",
+      "Amizade",
+      "Nova York"
+    ]
+  },
+  {
+    "nome": "Seinfeld",
+    "descricao": "Quatro amigos neuróticos de Nova York navegam pela comédia da vida cotidiana, explorando assuntos triviais com humor observacional, sendo uma 'série sobre o nada'.",
+    "ano": "1990",
+    "link": "https://www.sony.com/seinfeld",
+    "tags": [
+      "Comédia",
+      "Sitcom",
+      "Humor Observacional",
+      "Jerry Seinfeld"
+    ]
+  },
+  {
+    "nome": "Better Call Saul",
+    "descricao": "Acompanha a transformação do advogado Jimmy McGill no infame Saul Goodman, seis anos antes de conhecer Walter White, detalhando sua descida moral e profissional.",
+    "ano": "2015",
+    "link": "https://www.amc.com/shows/better-call-saul",
+    "tags": [
+      "Drama",
+      "Crime",
+      "Prequel",
+      "Advocacia"
+    ]
+  },
+  {
+    "nome": "Peaky Blinders",
+    "descricao": "Em Birmingham, logo após a Primeira Guerra Mundial, um gângster ambicioso e sua família comandam um império criminoso, liderados pelo implacável Thomas Shelby.",
+    "ano": "2013",
+    "link": "https://www.bbc.co.uk/programmes/p00y05c4",
+    "tags": [
+      "Crime",
+      "Drama Histórico",
+      "Gangues",
+      "Inglaterra"
+    ]
+  },
+  {
+    "nome": "Attack on Titan",
+    "descricao": "Em um mundo onde a humanidade vive atrás de muralhas gigantes para se proteger de criaturas humanoides devoradoras de homens chamadas Titãs, um jovem jura vingança após perder sua mãe.",
+    "ano": "2013",
+    "link": "https://shingeki.tv/final/",
+    "tags": [
+      "Anime",
+      "Ação",
+      "Fantasia Sombria",
+      "Sobrevivência"
+    ]
+  },
+  {
+    "nome": "O Mandaloriano",
+    "descricao": "Um caçador de recompensas solitário e silencioso opera nos confins da galáxia, longe da autoridade da Nova República, encontrando um ser sensível à Força que precisa proteger.",
+    "ano": "2019",
+    "link": "https://www.disneyplus.com/series/the-mandalorian",
+    "tags": [
+      "Star Wars",
+      "Ficção Científica",
+      "Aventura",
+      "Caçador de Recompensas"
+    ]
+  },
+  {
+    "nome": "Dark",
+    "descricao": "O desaparecimento de duas crianças na pequena cidade alemã de Winden expõe as vidas duplas e as relações fraturadas de quatro famílias, revelando um segredo de viagem no tempo que abrange três gerações.",
+    "ano": "2017",
+    "link": "https://www.netflix.com/title/80100172",
+    "tags": [
+      "Ficção Científica",
+      "Mistério",
+      "Viagem no Tempo",
+      "Alemão",
+      "Séries de TV"
+    ]
+  }
+]
